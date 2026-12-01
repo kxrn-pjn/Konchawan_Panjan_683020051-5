@@ -9,6 +9,7 @@ name: .venv
 ```python 
 python -m venv .venv # create python env.
 source .venv/bin/activate # activate python env
+pip install duckdb dbt-duckdb
 pip install -r requirements.txt #
 python scripts/data_extract.py
 
