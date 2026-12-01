@@ -13,3 +13,7 @@ sources:
         description: ข้อมูลผู้ขนส่ง
       - name: suppliers
         description: ผู้จำหน่ายสินค้า
+      - name: products
+        description: ข้อมูลสินค้า
+      - name: orders
+        description: ข้อมูลคำสั่งซื้อ
