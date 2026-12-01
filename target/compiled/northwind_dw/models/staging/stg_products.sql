@@ -1,6 +1,6 @@
 select 
     supplier_ids,
-    id,
+    id          as product_id,
     product_code,
     product_name,
     description,

@@ -19,6 +19,6 @@
     country_region,
     web_page,
     notes,
-    attachments   
+    attachments
 from "northwind_dw"."raw"."shippers"
   );

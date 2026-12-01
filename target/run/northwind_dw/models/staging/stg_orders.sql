@@ -2,7 +2,7 @@
   
   create view "northwind_dw"."main_staging"."stg_orders__dbt_tmp" as (
     select
-id,                                        
+id as order_id,                                        
 employee_id,                         
 customer_id,                      
 order_date,                    

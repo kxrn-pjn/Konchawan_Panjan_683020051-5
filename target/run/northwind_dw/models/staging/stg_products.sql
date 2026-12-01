@@ -3,7 +3,7 @@
   create view "northwind_dw"."main_staging"."stg_products__dbt_tmp" as (
     select 
     supplier_ids,
-    id,
+    id          as product_id,
     product_code,
     product_name,
     description,
