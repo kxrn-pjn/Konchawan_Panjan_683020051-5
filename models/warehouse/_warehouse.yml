@@ -1,0 +1,26 @@
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        data_tests: [not_null, unique]
+      - name: customer_id
+        data_tests: [not_null, unique]
+
+  - name: dim_employee
+    columns:
+      - name: employee_key
+        data_tests: [not_null, unique]
+      - name: employee_id
+        data_tests: [not_null, unique]
+
+  - name: dim_product
+    columns:
+      - name: product_key
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests: [not_null, unique]
+
+  - name: dim_shipper
+    columns:
+      - name: shipper_key
+        data_tests: [not_null, uniqu]

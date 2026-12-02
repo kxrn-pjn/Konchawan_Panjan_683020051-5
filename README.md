@@ -7,10 +7,18 @@ name: .venv
 `python -m venv .venv`
 
 ```git 
+git branch 
+git switch #เแลี่ยนชื่อbranch
 git add .
 git commit -m "add"
 git push
 git pull
+
+```dbt 
+dbt debug 
+dbt run #check run a table
+dbt test 
+
 
 ```python 
 python -m venv .venv # create python env.
