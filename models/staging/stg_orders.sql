@@ -1,10 +1,14 @@
 select
-id as order_id,                                        
+'current'      as source_system,
+id             as order_id,                                        
 employee_id,                         
 customer_id,                      
 order_date,                    
 shipped_date,                
-shipper_id,                
+shipper_id,
+cast(order_date as date) as order_date,
+cast(shipped_date as date) as shipped_date, 
+cast(paid_date as date) as paid_date,               
 ship_name,                 
 ship_address,         
 ship_city,                                  
@@ -18,5 +22,5 @@ paid_date,
 notes,                               
 tax_rate,                         
 tax_status_id                     
-status_id            
+status_id            as order_status_id,
 from {{ source('raw', 'orders') }}

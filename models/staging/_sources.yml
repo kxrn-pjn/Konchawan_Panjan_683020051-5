@@ -17,3 +17,9 @@ sources:
         description: ข้อมูลสินค้า
       - name: orders
         description: ข้อมูลคำสั่งซื้อ
+      - name: legacy_orders
+        description: ข้อมูลคำสั่งซื้อเก่า
+      - name: order_details
+        description: ข้อมูลรายละเอียดคำสั่งซื้อ
+      - name : legacy_order_details
+        description: ข้อมูลรายละเอียดคำสั่งซื้อเก่า
