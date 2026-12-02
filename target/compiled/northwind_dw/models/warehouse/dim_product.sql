@@ -1,4 +1,5 @@
-with products as (
+with 
+products as (
     select * from "northwind_dw"."main_staging"."stg_products"
 ),
 
@@ -24,4 +25,5 @@ select
     p.category,
     current_timestamp as insertion_timestamp
 from products p
-left join suppliers s on s.supplier_id = p.supplier_id
+left join suppliers s
+    on s.supplier_id = cast(split_part(p.supplier_ids, ';', 1) as integer)
