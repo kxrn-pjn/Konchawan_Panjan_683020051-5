@@ -20,3 +20,7 @@ select
     attachments,
     current_timestamp as insertion_timestamp
 from {{ ref('stg_customers') }}
+qualify row_number() over (
+    partition by customer_id
+    order by customer_id
+) = 1

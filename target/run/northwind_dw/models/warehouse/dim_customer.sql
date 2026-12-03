@@ -28,6 +28,10 @@
     attachments,
     current_timestamp as insertion_timestamp
 from "northwind_dw"."main_staging"."stg_customers"
+qualify row_number() over (
+    partition by customer_id
+    order by customer_id
+) = 1
     );
     
   
